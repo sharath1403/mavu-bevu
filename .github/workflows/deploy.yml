@@ -33,6 +33,7 @@ jobs:
           mkdir -p _site
           cp index.html robots.txt sitemap.xml _site/
           cp -R css fonts js videos _site/
+          cp -R annual-report-preview _site/
 
       - name: Upload site files
         uses: actions/upload-pages-artifact@v5
