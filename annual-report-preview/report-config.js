@@ -1,1 +1,2 @@
-// Set this to the public Vercel Blob URL after the report is uploaded.\n// Keep the URL public only if the report is approved for public distribution.\nwindow.ANNUAL_REPORT_PDF_URL = "./assets/annual-report-2026.pdf";\n
+// Public Vercel Blob URL for the approved annual report PDF.
+window.ANNUAL_REPORT_PDF_URL = "https://mf6cydkbwsoeb3d4.public.blob.vercel-storage.com/annual-report-2026.pdf";
